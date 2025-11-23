@@ -1,0 +1,35 @@
+/* Layout component styling */
+.layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: var(--color-bg);
+}
+
+.navbar {
+    background: var(--color-primary);
+    padding: var(--spacing-md);
+}
+
+.nav-list {
+    display: flex;
+    gap: var(--spacing-lg);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    color: var(--color-on-primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+.content {
+    flex: 1;
+    padding: var(--spacing-lg);
+}
